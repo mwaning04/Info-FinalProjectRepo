@@ -1,0 +1,64 @@
+[
+    {
+        "id": 152,
+        "name": "Chikorita",
+        "type": "Grass",
+        "hp": 210,
+        "sprite": "../images/chikorita.png",
+        "moves": [{
+            "name": "Tackle",
+            "type": "Normal",
+            "power": 40,
+            "accuracy": 100 
+        },
+    
+        {
+            "name": "Razor Leaf",
+            "type": "Grass",
+            "power": 55,
+            "accuracy": 95
+        }]
+    },
+
+    {
+        "id": 155,
+        "name": "Cyndaquil",
+        "type": "Fire",
+        "hp": 198,
+        "sprite": "../images/cyndaquil.png",
+        "moves": [{
+            "name": "Tackle",
+            "type": "Normal",
+            "power": 40,
+            "accuracy": 100 
+        },
+    
+        {
+            "name": "Ember",
+            "type": "Fire",
+            "power": 40,
+            "accuracy": 100
+        }]
+    },
+
+    {
+        "id": 158,
+        "name": "Totodile",
+        "type": "Water",
+        "hp": 220,
+        "sprite": "../images/totodile.png",
+        "moves": [{
+            "name": "Scratch",
+            "type": "Normal",
+            "power": 40,
+            "accuracy": 100 
+        },
+    
+        {
+            "name": "Water Gun",
+            "type": "Water",
+            "power": 40,
+            "accuracy": 100
+        }]
+    }
+]

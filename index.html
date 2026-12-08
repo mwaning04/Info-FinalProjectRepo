@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Pokemon Battle System</title>
+
+    <link rel="stylesheet" href="styles/styles.css">
+</head>
+<body>
+    <h1>Pokemon Battle System</h1>
+    <div>
+        <h2>Select Your Pokemon:</h2>
+        <select id="select">
+            <option value="0">Chikorita</option>
+            <option value="1">Cyndaquil</option>
+            <option value="2">Totodile</option>
+        </select>
+    </div>
+    <div>
+        <h2>Select Your Opponent:</h2>
+        <select id="opponent-select">
+            <option value="0">Chikorita</option>
+            <option value="1">Cyndaquil</option>
+            <option value="2">Totodile</option>
+        </select>
+    </div>
+    <button id="startBtn">Start Battle</button>
+
+    <div id="battle-area">
+        <div id="player-pokemon"></div>
+        <div id="opponent-pokemon"></div>
+    </div>
+
+    <div id="player-log"></div>
+    <div id="opponent-log"></div>
+
+
+
+    <p id="pokemon-img"></p>
+<script src="app/app.js"></script>
+</body>
+</html>

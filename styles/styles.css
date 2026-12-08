@@ -1,0 +1,30 @@
+button {
+    margin-top: 10px;
+    margin-right: 10px;
+    white-space: pre-line;
+}
+
+#battle-area {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+    min-height: 200px;
+    width: 100%;
+}
+
+#player-pokemon{
+    width: 45%;
+    text-align: center;
+    /* background-color: green; */
+}
+
+#opponent-pokemon {
+    width: 45%;
+    text-align: center;
+    /* background-color: blue; */
+}
+
+img {
+    width: 100px;
+    height: auto;
+}
